@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://theartisanalchurn.com/</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Products (from db.json) -->
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/pembe-waffle-kulahi</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&amp;h=300&amp;fit=crop</image:loc>
+      <image:title>Pembe Waffle Külahı</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/cilek-bahcesi</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&amp;h=300&amp;fit=crop</image:loc>
+      <image:title>Çilek Bahçesi</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/cikolata-soleni</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://theartisanalchurn.com/cikolata.png</image:loc>
+      <image:title>Çikolata Şöleni</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/karamel-ruyasi</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&amp;h=300&amp;fit=crop</image:loc>
+      <image:title>Karamel Rüyası</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/oreo-parfe</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://theartisanalchurn.com/oreo.png</image:loc>
+      <image:title>Oreo Parfé</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/fransiz-makaron</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://theartisanalchurn.com/makaron.png</image:loc>
+      <image:title>Fransız Makaron</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/cicekli-butik-kulah</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&amp;h=300&amp;fit=crop</image:loc>
+      <image:title>Çiçekli Butik Külah</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/flavor/ahududulu-dalgalar</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://theartisanalchurn.com/ahu.jpg</image:loc>
+      <image:title>Ahududulu Dalgalar</image:title>
+    </image:image>
+  </url>
+
+  <!-- Future pages -->
+  <url>
+    <loc>https://theartisanalchurn.com/about</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/contact</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://theartisanalchurn.com/blog</loc>
+    <lastmod>2026-04-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

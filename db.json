@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Pembe Waffle Külahı",
+      "description": "El yapımı waffle külahında tek top kremsi gelato — hafif dokusu ve çarpıcı pembesiyle yaz günlerinin simgesi.",
+      "price": 85,
+      "category": "meyveli",
+      "badge": "Popüler",
+      "badgeVariant": "secondary",
+      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Çilek Bahçesi",
+      "description": "Cam kavanozlarda kremsi panna cotta katmanları, üzerinde taze doğranmış çilek dilimleri — zarifliği ve tazeliği bir arada sunan butik lezzet.",
+      "price": 75,
+      "category": "meyveli",
+      "badge": null,
+      "badgeVariant": null,
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Çikolata Şöleni",
+      "description": "Çikolata ganajıyla damlayan katmanlı kek ve kakao kreması rozetleri — bitter çikolatanın yoğun lezzetiyle dolu, görsel bir şölen.",
+      "price": 90,
+      "category": "klasik",
+      "badge": null,
+      "badgeVariant": null,
+      "image": "/cikolata.png"
+    },
+    {
+      "id": 4,
+      "name": "Karamel Rüyası",
+      "description": "Siyah fon üzerinde sıcak altın karamel yağmuru, kadifemsi beyaz top — çarpıcı sunumuyla göz alır, lezzetiyle büyüler.",
+      "price": 80,
+      "category": "klasik",
+      "badge": "Yeni",
+      "badgeVariant": "tertiary",
+      "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Oreo Parfé",
+      "description": "Cam kadehte katmanlı Oreo kırıntısı, çikolata sos ve yumuşak krem dalgaları — her kaşıkta farklı bir doku, her ısırıkta yoğun bir şölen.",
+      "price": 70,
+      "category": "klasik",
+      "badge": null,
+      "badgeVariant": null,
+      "image": "/oreo.png"
+    },
+    {
+      "id": 6,
+      "name": "Fransız Makaron",
+      "description": "El yapımı Fransız makaronları — pembe, mor, turuncu ve yeşil tonlarda her biri farklı bir lezzet sürprizi barındıran narin kabuklar.",
+      "price": 78,
+      "category": "klasik",
+      "badge": null,
+      "badgeVariant": null,
+      "image": "/makaron.png"
+    },
+    {
+      "id": 7,
+      "name": "Çiçekli Butik Külah",
+      "description": "Yenilebilir çiçekler ve yaban mersiniyle süslenmiş renkli butik gelato topları — sanatsal sunumuyla her külah ayrı bir deneyim.",
+      "price": 82,
+      "category": "meyveli",
+      "badge": null,
+      "badgeVariant": null,
+      "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Ahududulu Dalgalar",
+      "description": "Rustik kasede kremsi vanilya topları, taze ahududu sosu dalgaları ve nane yaprağıyla taçlanmış — her kaşıkta ekşi-tatlı meyvenin kucaklaşması.",
+      "price": 77,
+      "category": "vegan",
+      "badge": "Yeni",
+      "badgeVariant": "tertiary",
+      "image": "/ahu.jpg"
+    }
+  ]
+}

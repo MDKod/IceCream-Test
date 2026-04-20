@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /private
+Disallow: /*.json$
+Disallow: /?*sort=
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Prevent indexing of duplicate/session URLs
+Disallow: /*?*utm_*
+Disallow: /*?*session=
+
+Sitemap: https://theartisanalchurn.com/sitemap.xml
+
